@@ -1,4 +1,4 @@
-# 📱 Unit Trust Dividend Calculator  
+# 📱 Dividend Calculator  
 Mobile Technology & Development – Individual Assignment
 
 This Android application calculates the monthly and total dividend based on the user's unit trust investment. The app is developed using Android Studio, following proper mobile design principles and clean, responsive UI practices.
@@ -95,25 +95,25 @@ Replace the placeholder images after uploading real screenshots into the /screen
 ## 📦 APK File
 The APK file is provided under the folder:
 
-C:\Users\ainzu\AndroidStudioProjects\DividendCalculator\apk
+apk/app-debug.apk
 
 ---
 
 ## 🔗 GitHub Repository Link
 (Replace with your real repo link)
 
-https://github.com/your-username/your-repo-name
+(https://github.com/ainzukrina/DividendCalculator)
 
 ---
 
-## 👩‍💻 Author
-Name: Hanun Wajihah  
-Matric No: 2023286192  
+## 👩‍💻 Author/developer
+Name: Ain Zukrina Balqis Binti Zamzuri
+Matric No: 2023436422 
 Course: CDCS240  
 
 ---
 
 ## © Copyright
-© 2025 Unit Trust Dividend Calculator. All rights reserved.
+© 2025 
 
 ---
